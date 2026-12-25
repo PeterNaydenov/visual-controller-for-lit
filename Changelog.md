@@ -1,6 +1,11 @@
 # Release History
 
 
+## 2.0.4 (2026-12-25)
+- [x] Dev dependency update. Typescript - v.7.1.0;
+- [x] Dependency update. Ask-for-promise - v.3.2.2;
+
+
 
 ## 2.0.3 (2026-10-27)
 - [x] **Fix: TypeScript consumers could not resolve the package types at all.** `package.json#exports` had no `types` condition, so TypeScript ignored the top-level `"types"` field and every consumer using `moduleResolution: node16`, `nodenext` or `bundler` got `TS2307: Cannot find module '@peter.naydenov/visual-controller-for-lit'`. The `exports` map now points each condition at its own declaration file — `dist/index.d.ts` for `import`, `dist/index.d.cts` for `require`.
